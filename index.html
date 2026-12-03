@@ -255,7 +255,22 @@
       opts: ["$f(x)=-x+20$", "$f(x)=-x+2$", "$f(x)=x+20$", "$f(x)=-x-20$"], ok: 0,
       lines: [{ k: -1, d: 20 }], xr: [-20, 40], xs: 10, yr: [-20, 40], ys: 10,
       review: ["Graph, beide Achsen in 10er-Schritten", "$f(x)=-x+20$"],
-      why: "Ein Kästchen entspricht auf beiden Achsen $10$. Der Graph schneidet die $y$-Achse bei $y=20$, also ist $d=20$ (nicht $2$). Von $(0|20)$ nach $(20|0)$ geht man $20$ nach rechts und $20$ nach unten, also ist $k=-1$." }
+      why: "Ein Kästchen entspricht auf beiden Achsen $10$. Der Graph schneidet die $y$-Achse bei $y=20$, also ist $d=20$ (nicht $2$). Von $(0|20)$ nach $(20|0)$ geht man $20$ nach rechts und $20$ nach unten, also ist $k=-1$." },
+    { text: "Eine Wanderin startet auf $400$ m Seehöhe und steigt pro Stunde um $300$ m auf. Welche Funktion beschreibt ihre Höhe $h$ (in m) nach $x$ Stunden?",
+      noGraph: true,
+      opts: ["$h(x)=300x+400$", "$h(x)=400x+300$", "$h(x)=300x-400$", "$h(x)=-300x+400$"], ok: 0,
+      review: ["Start $400$ m, Aufstieg $300$ m pro Stunde", "$h(x)=300x+400$"],
+      why: "Die Starthöhe ist $d=400$. Die Höhe nimmt pro Stunde um $300$ m zu, also ist $k=300$. Die Funktion lautet $h(x)=300x+400$." },
+    { text: "Gegeben ist die Funktion $f$ mit $f(x)=3x-2$. Welchen Funktionswert hat $f$ an der Stelle $x=4$?",
+      noGraph: true,
+      opts: ["$f(4)=10$", "$f(4)=14$", "$f(4)=12$", "$f(4)=6$"], ok: 0,
+      review: ["$f(x)=3x-2$, Stelle $x=4$", "Funktionswert $10$"],
+      why: "Man setzt die Stelle $x=4$ ein: $f(4)=3\\cdot 4-2=12-2=10$. Der Funktionswert an der Stelle $4$ ist $10$." },
+    { text: "Gegeben ist die Funktion $f$ mit $f(x)=-2x+5$. An welcher Stelle $x$ hat $f$ den Funktionswert $1$?",
+      noGraph: true,
+      opts: ["$x=2$", "$x=-2$", "$x=3$", "$x=4$"], ok: 0,
+      review: ["$f(x)=-2x+5$, Funktionswert $1$", "Stelle $x=2$"],
+      why: "Man setzt $f(x)=1$: $-2x+5=1$, also $-2x=-4$ und damit $x=2$. Probe: $f(2)=-4+5=1$." }
   ];
 
   POOL.mittel = [
@@ -358,7 +373,27 @@
       opts: ["$K(x)=2x+20$", "$K(x)=20x+2$", "$K(x)=x+20$", "$K(x)=2x+10$"], ok: 0,
       lines: [{ k: 2, d: 20 }], xr: [0, 40], xs: 10, yr: [0, 100], ys: 20,
       review: ["Kostengraph, $x$ in 10er-, $K$ in 20er-Schritten", "$K(x)=2x+20$"],
-      why: "Auf der $x$-Achse entspricht ein Kästchen $10$ km, auf der $y$-Achse $20$ €. Der Graph beginnt bei $20$, die Grundgebühr beträgt also $d=20$ €. Von $(0|20)$ nach $(10|40)$ geht man $10$ km nach rechts und $20$ € nach oben, also ist $k=\\frac{20}{10}=2$." }
+      why: "Auf der $x$-Achse entspricht ein Kästchen $10$ km, auf der $y$-Achse $20$ €. Der Graph beginnt bei $20$, die Grundgebühr beträgt also $d=20$ €. Von $(0|20)$ nach $(10|40)$ geht man $10$ km nach rechts und $20$ € nach oben, also ist $k=\\frac{20}{10}=2$." },
+    { text: "Ein Fitnessstudio verlangt eine einmalige Anmeldegebühr von $30$ € und danach $25$ € pro Monat. Nach wie vielen Monaten hat man insgesamt $180$ € bezahlt?",
+      noGraph: true,
+      opts: ["Nach $6$ Monaten", "Nach $7$ Monaten", "Nach $5$ Monaten", "Nach $8$ Monaten"], ok: 0,
+      review: ["$30$ € Anmeldung + $25$ € pro Monat, insgesamt $180$ €", "nach $6$ Monaten"],
+      why: "Die Gesamtkosten sind $K(x)=25x+30$. Aus $25x+30=180$ folgt $25x=150$ und damit $x=6$. Probe: $25\\cdot 6+30=180$." },
+    { text: "Ein Handyakku ist anfangs zu $100\\,\\%$ geladen und verliert gleichmäßig $8\\,\\%$ pro Stunde. Nach wie vielen Stunden sind noch $20\\,\\%$ übrig?",
+      noGraph: true,
+      opts: ["Nach $10$ Stunden", "Nach $12{,}5$ Stunden", "Nach $2{,}5$ Stunden", "Nach $15$ Stunden"], ok: 0,
+      review: ["$100\\,\\%$, minus $8\\,\\%$ pro Stunde, Rest $20\\,\\%$", "nach $10$ Stunden"],
+      why: "Der Akkustand ist $A(x)=-8x+100$. Aus $-8x+100=20$ folgt $-8x=-80$ und damit $x=10$. Nach $12{,}5$ Stunden wäre der Akku ganz leer." },
+    { text: "Die Abbildung zeigt den Graphen einer linearen Funktion $f$. Welchen Funktionswert hat $f$ an der Stelle $x=3$?",
+      opts: ["$f(3)=5$", "$f(3)=3$", "$f(3)=7$", "$f(3)=6$"], ok: 0,
+      lines: [{ k: 2, d: -1 }], xr: [-2, 4], yr: [-5, 8],
+      review: ["Graph, Stelle $x=3$", "Funktionswert $5$"],
+      why: "Man geht auf der $x$-Achse zur Stelle $3$ und von dort senkrecht nach oben bis zum Graphen. Dort liest man auf der $y$-Achse den Funktionswert $5$ ab. Rechnerisch: $f(x)=2x-1$, also $f(3)=2\\cdot 3-1=5$." },
+    { text: "Gegeben ist die Funktion $f$ mit $f(x)=0{,}5x+3$. An welcher Stelle $x$ hat $f$ den Funktionswert $7$?",
+      noGraph: true,
+      opts: ["$x=8$", "$x=14$", "$x=5$", "$x=2$"], ok: 0,
+      review: ["$f(x)=0{,}5x+3$, Funktionswert $7$", "Stelle $x=8$"],
+      why: "Man setzt $f(x)=7$: $0{,}5x+3=7$, also $0{,}5x=4$ und damit $x=8$. Probe: $f(8)=0{,}5\\cdot 8+3=7$." }
   ];
 
   POOL.schwer = [
@@ -453,7 +488,22 @@
       opts: ["$S(20|50)$", "$S(2|5)$", "$S(50|20)$", "$S(20|40)$"], ok: 0,
       lines: [{ k: 2, d: 10 }, { k: -1, d: 70 }], xr: [-10, 50], xs: 10, yr: [-10, 90], ys: 10,
       review: ["Schnittpunkt der Graphen (10er-Schritte)", "$S(20|50)$"],
-      why: "Ein Kästchen entspricht auf beiden Achsen $10$. Die Graphen schneiden einander bei $x=20$ und $y=50$. Probe mit $y=2x+10$ und $y=-x+70$: $2\\cdot 20+10=50$ und $-20+70=50$." }
+      why: "Ein Kästchen entspricht auf beiden Achsen $10$. Die Graphen schneiden einander bei $x=20$ und $y=50$. Probe mit $y=2x+10$ und $y=-x+70$: $2\\cdot 20+10=50$ und $-20+70=50$." },
+    { text: "Zwischen der Temperatur in Grad Celsius und in Grad Fahrenheit besteht ein linearer Zusammenhang: $0$ °C entsprechen $32$ °F, $100$ °C entsprechen $212$ °F. Wie viel °F entsprechen $25$ °C?",
+      noGraph: true,
+      opts: ["$77$ °F", "$57$ °F", "$45$ °F", "$87$ °F"], ok: 0,
+      review: ["$0$ °C $=32$ °F, $100$ °C $=212$ °F, gesucht: $25$ °C", "$77$ °F"],
+      why: "Steigung: $k=\\frac{212-32}{100-0}=1{,}8$. Der Wert bei $0$ °C ist $d=32$, also $F(x)=1{,}8x+32$. Damit ist $F(25)=1{,}8\\cdot 25+32=45+32=77$." },
+    { text: "Zwei Orte sind $120$ km voneinander entfernt. Gleichzeitig fährt eine Radfahrerin mit $20$ km/h vom Ort A Richtung B und ein Radfahrer mit $30$ km/h vom Ort B Richtung A. Nach wie vielen Stunden begegnen sie einander?",
+      noGraph: true,
+      opts: ["Nach $2{,}4$ Stunden", "Nach $3$ Stunden", "Nach $6$ Stunden", "Nach $4$ Stunden"], ok: 0,
+      review: ["$120$ km, $20$ km/h und $30$ km/h entgegen", "nach $2{,}4$ Stunden"],
+      why: "Entfernung vom Ort A: $s_1(t)=20t$ und $s_2(t)=120-30t$. Gleichsetzen: $20t=120-30t$, also $50t=120$ und damit $t=2{,}4$. Sie begegnen einander nach $2{,}4$ Stunden, also nach $2$ Stunden und $24$ Minuten." },
+    { text: "Eine lineare Funktion $f$ hat an der Stelle $x=2$ den Funktionswert $7$ und an der Stelle $x=5$ den Funktionswert $16$. Wie lautet die Funktionsgleichung?",
+      noGraph: true,
+      opts: ["$f(x)=3x+1$", "$f(x)=2x+3$", "$f(x)=3x-1$", "$f(x)=4x-1$"], ok: 0,
+      review: ["$f(2)=7$, $f(5)=16$", "$f(x)=3x+1$"],
+      why: "Aus den Punkten $(2|7)$ und $(5|16)$ folgt $k=\\frac{16-7}{5-2}=3$. Einsetzen von $(2|7)$: $7=3\\cdot 2+d$, also $d=1$. Die Funktion lautet $f(x)=3x+1$. Die anderen Gleichungen liefern nur an einer der beiden Stellen den richtigen Funktionswert." }
   ];
 
   var TIP = "<strong>Merkregeln:</strong> $f(x)=kx+d$ mit der Steigung $k$ und dem $y$-Achsenabschnitt $d$. Für $k>0$ steigt der Graph, für $k<0$ fällt er. Steigung durch zwei Punkte: $k=\\frac{y_2-y_1}{x_2-x_1}$. Nullstelle: $f(x)=0$ lösen. Parallele Geraden haben gleiches $k$. Bei beschrifteten Achsen zuerst nachsehen, welche Zahl ein Kästchen bedeutet. Schnittpunkt: Funktionsterme gleichsetzen.";
